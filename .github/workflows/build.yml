@@ -33,4 +33,4 @@ jobs:
 
       - name: Build Gatling
         working-directory: gatling
-        run: ./mvnw --batch-mode -Dstyle.color=always --no-transfer-progress test-compile
+        run: ./mvnw --batch-mode -Dstyle.color=always --no-transfer-progress spotless:check test-compile
