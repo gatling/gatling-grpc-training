@@ -34,3 +34,7 @@ jobs:
       - name: Build Gatling
         working-directory: gatling
         run: ./mvnw --batch-mode -Dstyle.color=always --no-transfer-progress spotless:check test-compile
+
+      - name: Build server
+        working-directory: server
+        run: ./gradlew spotlessCheck classes
