@@ -34,13 +34,11 @@ public class CalculatorSimulation extends Simulation {
       // TODO
       ;
 
-  // spotless:off
-    // ./mvnw gatling:test -Dgrpc.scenario=unary
-    // ./mvnw gatling:test -Dgrpc.scenario=serverStreaming
-    // ./mvnw gatling:test -Dgrpc.scenario=clientStreaming
-    // ./mvnw gatling:test -Dgrpc.scenario=bidirectionalStreaming
-    // ./mvnw gatling:test -Dgrpc.scenario=deadlines
-    // spotless:on
+  // ./mvnw gatling:test -Dgrpc.scenario=unary
+  // ./mvnw gatling:test -Dgrpc.scenario=serverStreaming
+  // ./mvnw gatling:test -Dgrpc.scenario=clientStreaming
+  // ./mvnw gatling:test -Dgrpc.scenario=bidirectionalStreaming
+  // ./mvnw gatling:test -Dgrpc.scenario=deadlines
 
   {
     String name = System.getProperty("grpc.scenario");
